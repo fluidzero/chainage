@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "fluidzero",
+  "description": "Plugins from FluidZero. Chainage: quality assurance for road construction, from your AI assistant.",
+  "owner": { "name": "Escape Velocity Labs Inc." },
+  "plugins": [
+    {
+      "name": "chainage",
+      "source": "./plugins/chainage",
+      "description": "Work with Chainage from Claude Code: road status by chainage, layer and side, inspections (RFIs), test results, approvals, progress and contract documents. Adds the Chainage MCP server and the skill that teaches Claude to use it. You sign in with your own Chainage account.",
+      "version": "1.1.0",
+      "author": { "name": "Escape Velocity Labs Inc." },
+      "homepage": "https://chainage.fluidzero.ai",
+      "category": "productivity"
+    }
+  ]
+}

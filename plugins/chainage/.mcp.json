@@ -1,0 +1,6 @@
+{
+  "chainage": {
+    "type": "http",
+    "url": "https://mcp.chainage.fluidzero.ai/mcp"
+  }
+}

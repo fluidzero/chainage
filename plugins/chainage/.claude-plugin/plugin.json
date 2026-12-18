@@ -1,0 +1,10 @@
+{
+  "name": "chainage",
+  "version": "1.1.0",
+  "description": "Chainage for Claude Code: the hosted Chainage MCP server plus the skill for road-construction QA (inspections, tests, approvals, progress).",
+  "author": {
+    "name": "Escape Velocity Labs Inc."
+  },
+  "homepage": "https://chainage.fluidzero.ai",
+  "privacyPolicyUrl": "https://www.fluidzero.ai/privacy"
+}
